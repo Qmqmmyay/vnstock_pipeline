@@ -5,7 +5,9 @@ A Python package for Vietnamese market data analysis.
 ## Installation
 
 ```bash
-pip install vnstock_pipeline
+git clone https://github.com/Qmqmmyay/vnstock_pipeline.git
+cd vnstock_pipeline
+pip install -e .
 ```
 
 ## Usage
@@ -13,4 +15,3 @@ pip install vnstock_pipeline
 ```python
 import vnstock_pipeline
 ```
-
